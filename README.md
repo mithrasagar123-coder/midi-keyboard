@@ -7,9 +7,9 @@ A custom MIDI keypad with switches, sliders, rotary encoders, neopixels and capa
 I designed this for my Week 3 project of halflife, a 10-week program where you can design and build hardware projects free of cost!
 
 
-<img width="632" height="541" alt="ab4aeca94699c78421f0c7d0bc614acd8a03c7f592c0d3b72c2567b64fa89f60" src="https://github.com/user-attachments/assets/ccb6ed5f-24a9-478e-8ee5-65911b2b22b9" />
+<img width="632" height="541" alt="MIDI Keyboard Front" src="https://github.com/user-attachments/assets/ccb6ed5f-24a9-478e-8ee5-65911b2b22b9" />
 
-<img width="572" height="536" alt="1bf5ecf33234d2f499b2cd3eaa7dd210c01cd2e08a01619c340245e392bc29f9" src="https://github.com/user-attachments/assets/c3a7a365-4c55-433d-bbf2-4b43e7cb4849" />
+<img width="572" height="536" alt="MIDI Keyboard Back" src="https://github.com/user-attachments/assets/c3a7a365-4c55-433d-bbf2-4b43e7cb4849" />
 
 ## Parts
 * Bourns Slide Potentiometers: analog faders
@@ -20,34 +20,34 @@ I designed this for my Week 3 project of halflife, a 10-week program where you c
 * Custom keycaps!
 
 ## Schematic
-<img width="910" height="475" alt="Screenshot 2026-11-30 at 11 25 50 PM" src="https://github.com/user-attachments/assets/9b0c6fef-8e77-46ec-8fec-a0dd2ebbb794" />
+<img width="910" height="475" alt="Schematic Overview" src="https://github.com/user-attachments/assets/9b0c6fef-8e77-46ec-8fec-a0dd2ebbb794" />
 
 ### Microcontroller
-<img width="462" height="467" alt="Screenshot 2026-11-30 at 11 37 29 PM" src="https://github.com/user-attachments/assets/6ebfafa1-b155-4079-b3fe-dbfa028c0483" />
+<img width="462" height="467" alt="Microcontroller Schematic" src="https://github.com/user-attachments/assets/6ebfafa1-b155-4079-b3fe-dbfa028c0483" />
 
 ### Switches
-<img width="348" height="465" alt="Screenshot 2026-11-30 at 11 37 48 PM" src="https://github.com/user-attachments/assets/fb24d981-cd4d-4482-af6c-e9e5bc444df9" />
+<img width="348" height="465" alt="Switches Schematic" src="https://github.com/user-attachments/assets/fb24d981-cd4d-4482-af6c-e9e5bc444df9" />
 
 ### Rotary Encoders
-<img width="389" height="347" alt="Screenshot 2026-11-30 at 11 38 16 PM" src="https://github.com/user-attachments/assets/4e4644c9-1418-4087-a840-d4c2a02812f0" />
+<img width="389" height="347" alt="Rotary Encoders Schematic" src="https://github.com/user-attachments/assets/4e4644c9-1418-4087-a840-d4c2a02812f0" />
 
 ### Bourns Slide Potentiometers
-<img width="435" height="384" alt="Screenshot 2026-11-30 at 11 38 49 PM" src="https://github.com/user-attachments/assets/8fea17bd-b7ac-41b9-97bc-2c2649847f22" />
+<img width="435" height="384" alt="Sliders Schematic" src="https://github.com/user-attachments/assets/8fea17bd-b7ac-41b9-97bc-2c2649847f22" />
 
 ### Capacitive Touch Buttons
-<img width="300" height="199" alt="Screenshot 2026-11-30 at 11 39 11 PM" src="https://github.com/user-attachments/assets/8b7f44eb-bc9e-4207-9c2c-3704e4fb2fb8" />
+<img width="300" height="199" alt="Touch Buttons Schematic" src="https://github.com/user-attachments/assets/8b7f44eb-bc9e-4207-9c2c-3704e4fb2fb8" />
 
 ### Neopixels
-<img width="656" height="240" alt="Screenshot 2026-11-30 at 11 39 34 PM" src="https://github.com/user-attachments/assets/d8f26af5-f116-47e9-bf64-7b69a413a618" />
+<img width="656" height="240" alt="Neopixels Schematic" src="https://github.com/user-attachments/assets/d8f26af5-f116-47e9-bf64-7b69a413a618" />
 
 ## Board
-<img width="716" height="652" alt="Screenshot 2026-10-25 at 10 43 40 PM" src="https://github.com/user-attachments/assets/f08d073f-bdf1-43c5-9f2d-fb3eb7df5acf" />
+<img width="716" height="652" alt="Board Overview" src="https://github.com/user-attachments/assets/f08d073f-bdf1-43c5-9f2d-fb3eb7df5acf" />
 
 *(The small guy in the corner is Toya Aoyagi from Project Sekai. He plays piano.)*
 
 ## Custom Keycaps
 
-<img width="772" height="556" alt="Screenshot 2026-10-25 at 10 46 40 PM" src="https://github.com/user-attachments/assets/1ac8fbfb-ef64-4a2a-9be9-04d96e569df5" />
+<img width="772" height="556" alt="Three Keycaps" src="https://github.com/user-attachments/assets/1ac8fbfb-ef64-4a2a-9be9-04d96e569df5" />
 
 Made with CAD. They're also music themed!
 
