@@ -20,7 +20,25 @@ I designed this for my Week 3 project of halflife, a 10-week program where you c
 * Custom keycaps!
 
 ## Schematic
-<img width="895" height="615" alt="Screenshot 2026-10-25 at 10 43 15 PM" src="https://github.com/user-attachments/assets/ec38df3a-17f7-49d1-a7d8-e2376d4be4ab" />
+<img width="910" height="475" alt="Screenshot 2026-11-30 at 11 25 50 PM" src="https://github.com/user-attachments/assets/9b0c6fef-8e77-46ec-8fec-a0dd2ebbb794" />
+
+### Microcontroller
+<img width="462" height="467" alt="Screenshot 2026-11-30 at 11 37 29 PM" src="https://github.com/user-attachments/assets/6ebfafa1-b155-4079-b3fe-dbfa028c0483" />
+
+### Switches
+<img width="348" height="465" alt="Screenshot 2026-11-30 at 11 37 48 PM" src="https://github.com/user-attachments/assets/fb24d981-cd4d-4482-af6c-e9e5bc444df9" />
+
+### Rotary Encoders
+<img width="389" height="347" alt="Screenshot 2026-11-30 at 11 38 16 PM" src="https://github.com/user-attachments/assets/4e4644c9-1418-4087-a840-d4c2a02812f0" />
+
+### Bourns Slide Potentiometers
+<img width="435" height="384" alt="Screenshot 2026-11-30 at 11 38 49 PM" src="https://github.com/user-attachments/assets/8fea17bd-b7ac-41b9-97bc-2c2649847f22" />
+
+### Capacitive Touch Buttons
+<img width="300" height="199" alt="Screenshot 2026-11-30 at 11 39 11 PM" src="https://github.com/user-attachments/assets/8b7f44eb-bc9e-4207-9c2c-3704e4fb2fb8" />
+
+### Neopixels
+<img width="656" height="240" alt="Screenshot 2026-11-30 at 11 39 34 PM" src="https://github.com/user-attachments/assets/d8f26af5-f116-47e9-bf64-7b69a413a618" />
 
 ## Board
 <img width="716" height="652" alt="Screenshot 2026-10-25 at 10 43 40 PM" src="https://github.com/user-attachments/assets/f08d073f-bdf1-43c5-9f2d-fb3eb7df5acf" />
