@@ -6,10 +6,9 @@ A custom MIDI keypad with switches, sliders, rotary encoders, neopixels and capa
 
 I designed this for my Week 3 project of halflife, a 10-week program where you can design and build hardware projects free of cost!
 
+<img width="656" height="465" alt="MIDI Keyboard Front" src="https://github.com/user-attachments/assets/6b157836-e545-4791-8f52-a13e83d40eff" />
 
-<img width="632" height="541" alt="MIDI Keyboard Front" src="https://github.com/user-attachments/assets/ccb6ed5f-24a9-478e-8ee5-65911b2b22b9" />
-
-<img width="572" height="536" alt="MIDI Keyboard Back" src="https://github.com/user-attachments/assets/c3a7a365-4c55-433d-bbf2-4b43e7cb4849" />
+<img width="648" height="459" alt="MIDI Keyboard Back" src="https://github.com/user-attachments/assets/bac24ec9-f755-4c9f-a744-ece251e5ff5f" />
 
 ## Parts
 * Bourns Slide Potentiometers: analog faders
