@@ -16,7 +16,7 @@ I designed this for my Week 3 project of halflife, a 10-week program where you c
 * Kailh Choc Low-Profile Switches!
 * SK6812 MINI-E Neopixels: Cool RGB lighting!
 * EC11 Rotary Encoders: spinny spinny knob!
-* Capacitive Touch Keys!
+* Heart-shaped Capacitive Touch Keys!
 * Custom keycaps!
 
 ## Schematic
@@ -41,9 +41,10 @@ I designed this for my Week 3 project of halflife, a 10-week program where you c
 <img width="656" height="240" alt="Neopixels Schematic" src="https://github.com/user-attachments/assets/d8f26af5-f116-47e9-bf64-7b69a413a618" />
 
 ## Board
-<img width="716" height="652" alt="Board Overview" src="https://github.com/user-attachments/assets/f08d073f-bdf1-43c5-9f2d-fb3eb7df5acf" />
 
-*(The small guy in the corner is Toya Aoyagi from Project Sekai. He plays piano.)*
+<img width="798" height="562" alt="Screenshot 2026-12-16 at 8 35 52 PM" src="https://github.com/user-attachments/assets/74e1f29c-4005-409b-a50d-5718c66e8b00" />
+
+*(The small guy in the middle is Toya Aoyagi from Project Sekai. He plays piano.)*
 
 ## Custom Keycaps
 
