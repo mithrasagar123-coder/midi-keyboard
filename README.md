@@ -42,7 +42,7 @@ I designed this for my Week 3 project of halflife, a 10-week program where you c
 
 ## Board
 
-<img width="798" height="562" alt="Screenshot 2026-12-16 at 8 35 52 PM" src="https://github.com/user-attachments/assets/74e1f29c-4005-409b-a50d-5718c66e8b00" />
+<img width="798" height="562" alt="Board Overview" src="https://github.com/user-attachments/assets/74e1f29c-4005-409b-a50d-5718c66e8b00" />
 
 *(The small guy in the middle is Toya Aoyagi from Project Sekai. He plays piano.)*
 
@@ -50,7 +50,7 @@ I designed this for my Week 3 project of halflife, a 10-week program where you c
 
 <img width="772" height="556" alt="Three Keycaps" src="https://github.com/user-attachments/assets/1ac8fbfb-ef64-4a2a-9be9-04d96e569df5" />
 
-Made with CAD. They're also music themed!
+[Made with CAD](https://cad.onshape.com/documents/05fd067d13d0d652e99d6686/w/c8529ee4093732fc391b6186/e/e40a38e330c7de1b406bcf10?renderMode=0&uiState=6b236b34a1bfbd6184aafe1f). They're also music themed!
 
 ## BOM
 
