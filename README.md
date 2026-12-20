@@ -19,7 +19,7 @@ I designed this for my Week 3 project of halflife, a 10-week program where you c
 * Custom keycaps!
 
 ## Schematic
-<img width="910" height="475" alt="Schematic Overview" src="https://github.com/user-attachments/assets/9b0c6fef-8e77-46ec-8fec-a0dd2ebbb794" />
+<img width="893" height="576" alt="Schematic Overview" src="https://github.com/user-attachments/assets/842822e8-ee6a-4739-8289-a8367f2fdc51" />
 
 ### Microcontroller
 <img width="462" height="467" alt="Microcontroller Schematic" src="https://github.com/user-attachments/assets/6ebfafa1-b155-4079-b3fe-dbfa028c0483" />
