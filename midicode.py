@@ -1,4 +1,4 @@
-# MIDI controller in plain CircuitPython without using KMK
+# MIDI controller without using KMK
 import random
 import time
 
@@ -20,12 +20,12 @@ from rainbowio import colorwheel
 
 # MIDI channels count from 0 here, so 0 is "channel 1"
 NOTE_CHANNEL = 0
-DRUM_CHANNEL = 9  # channel 10, the General MIDI percussion channel
+DRUM_CHANNEL = 9  # channel 10
 
 midi = adafruit_midi.MIDI(midi_out=usb_midi.ports[1], out_channel=NOTE_CHANNEL)
 consumer = ConsumerControl(usb_hid.devices)
 
-# Touch pads: C major scale. Don't touch them during boot (calibration).
+# Touch pads: C major scale, don't touch them during boot 
 TOUCH_PINS = (pin.GPIO13, pin.GPIO12, pin.GPIO11, pin.GPIO10,
               pin.GPIO9, pin.GPIO8, pin.GPIO7)
 TOUCH_NOTES = (60, 62, 64, 65, 67, 69, 71)
@@ -34,21 +34,21 @@ pad_state = [False] * len(pads)
 
 # Switches: kick, snare, hi-hat. keypad handles debouncing.
 DRUM_NOTES = (36, 38, 42)
-switches = keypad.Keys((pin.GPIO4, pin.GPIO5, pin.GPIO6),
+switches = keypad.Keys((pin.GPIO43, pin.GPIO44, pin.GPIO6),  # TX, RX, GP6
                        value_when_pressed=False, pull=True)
 
-# Encoder: computer volume. Swap the two pins if it turns the wrong way.
-encoder = rotaryio.IncrementalEncoder(pin.GPIO43, pin.GPIO44, divisor=4)
+# Encoder: computer volume
+encoder = rotaryio.IncrementalEncoder(pin.GPIO1, pin.GPIO2, divisor=4)
 last_position = encoder.position
 
 # Sliders: [analog input, CC number, last value sent]
 sliders = [
-    [analogio.AnalogIn(pin.GPIO2), 1, None],  # mod wheel
-    [analogio.AnalogIn(pin.GPIO1), 7, None],  # channel volume
+    [analogio.AnalogIn(pin.GPIO3), 1, None],  # SLIDE1: mod wheel
+    [analogio.AnalogIn(pin.GPIO4), 7, None],  # SLIDE2: channel volume
 ]
 
 # RGB LEDs
-pixels = neopixel.NeoPixel(pin.GPIO3, 3, brightness=80 / 255, auto_write=False)
+pixels = neopixel.NeoPixel(pin.GPIO5, 3, brightness=80 / 255, auto_write=False)
 COLOR_INTERVAL_NS = 500_000_000  # new colors every 0.5 s
 last_frame = 0  # 0 makes the first colors appear right away
 
@@ -102,6 +102,6 @@ while True:
     if now - last_frame >= COLOR_INTERVAL_NS:
         last_frame = now
         for i in range(len(pixels)):
-            # A random hue from the color wheel gives bright, saturated colors
+            # A random hue from the color wheel 
             pixels[i] = colorwheel(random.randint(0, 255))
         pixels.show()
