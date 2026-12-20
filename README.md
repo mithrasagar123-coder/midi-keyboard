@@ -6,9 +6,9 @@ A custom MIDI keypad with switches, sliders, rotary encoders, neopixels and capa
 
 I designed this for my Week 3 project of halflife, a 10-week program where you can design and build hardware projects free of cost!
 
-<img width="656" height="465" alt="MIDI Keyboard Front" src="https://github.com/user-attachments/assets/6b157836-e545-4791-8f52-a13e83d40eff" />
+<img width="654" height="471" alt="MIDI Keyboard Front" src="https://github.com/user-attachments/assets/6c5c7585-b574-4e20-8c9d-91f46ae53e6b" />
 
-<img width="648" height="459" alt="MIDI Keyboard Back" src="https://github.com/user-attachments/assets/bac24ec9-f755-4c9f-a744-ece251e5ff5f" />
+<img width="670" height="460" alt="MIDI Keyboard Back" src="https://github.com/user-attachments/assets/f34aae20-946e-4a19-b759-cb6e1b42be4a" />
 
 ## Parts
 * Bourns Slide Potentiometers: analog faders
@@ -37,11 +37,12 @@ I designed this for my Week 3 project of halflife, a 10-week program where you c
 <img width="300" height="199" alt="Touch Buttons Schematic" src="https://github.com/user-attachments/assets/8b7f44eb-bc9e-4207-9c2c-3704e4fb2fb8" />
 
 ### Neopixels
-<img width="656" height="240" alt="Neopixels Schematic" src="https://github.com/user-attachments/assets/d8f26af5-f116-47e9-bf64-7b69a413a618" />
+<img width="677" height="244" alt="Neopixels Schematic" src="https://github.com/user-attachments/assets/fa8f5507-ca1a-4388-aa4d-b1fcb7734447" />
+
 
 ## Board
 
-<img width="798" height="562" alt="Board Overview" src="https://github.com/user-attachments/assets/74e1f29c-4005-409b-a50d-5718c66e8b00" />
+<img width="842" height="596" alt="Board Overview" src="https://github.com/user-attachments/assets/5c0c1407-3ba6-4c8a-8dd7-c929ea72bf80" />
 
 *(The small guy in the middle is Toya Aoyagi from Project Sekai. He plays piano.)*
 
@@ -61,7 +62,7 @@ I designed this for my Week 3 project of halflife, a 10-week program where you c
 | EC11 Rotary Encoders | 1 | [AliExpress](https://www.aliexpress.us/item/3256807457768762.html?spm=a2g0o.detail.0.0.75d5I4OTI4OTV3&mp=1&pdp_npi=6%40dis%21USD%21USD+1.59%21USD+1.59%21%21USD+1.59%21%21%21%4021030f4a17929798118182921e0d61%2112000041630839430%21ct%21US%218341090660%21%211%210%21&_gl=1*1y8e9g4*_gcl_aw*R0NMLjE3OTI5NzkwMjAuQ2p3S0NBancwZmJXQmhCa0Vpd0F3SnVROFdQVDFIU1EzY2NqUmpMQUg1TjBmLTcxMFBUWjZLTlZMU19RVUtyU1dUR0NodlljUHFILUd4b0NRRklRQXZEX0J3RQ..*_gcl_dc*R0NMLjE3OTI5NzU2NDEuQ2p3S0NBancwZmJXQmhCa0Vpd0F3SnVROGQxNnpKUFVmNms3enBmVUhWZ1VPR3ZBcnk2VVMyQXp0MF9rdVJMd1pqUXdWLXd4Z3FMXzZSb0NLNVFRQXZEX0J3RQ..*_gcl_au*ODkwMzgyODczLjE3OTE3NzUwMzY.*_ga*MTgxNzgzODk1OC4xNzkyOTczNzgy*_ga_VED1YSGNC7*czE3OTI5NzkwMjIkbzIkZzEkdDE3OTI5Nzk4MTEkajYwJGwwJGgw&gatewayAdapt=glo2usa) | $1.40 | $1.40 |  
 | Kailh Choc Low-Profile Switches | 1 | [AliExpress](https://www.aliexpress.us/item/3256812653947991.html?spm=a2g0o.productlist.main.5.46583c5f4cJJz8&algo_pvid=ebc10692-7dcd-47ba-b681-e56178b7efc4&algo_exp_id=ebc10692-7dcd-47ba-b681-e56178b7efc4-4&pdp_ext_f=%7B%22order%22%3A%2254%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%214.36%211.09%21%21%214.36%211.09%21%402103119c17929747023374751e0eba%2112000059499320560%21sea%21US%218341090660%21ABX%211%210%21n_tag%3A-29910%3Bd%3A87101d9a%3Bm03_new_user%3A-29895%3BpisId%3A5000000218165390&curPageLogUid=EVQYU9kkAF7W&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005012840262743%7C_p_origin_prod%3A) | $4.99 | $4.99 |  
 | Resistors | 1 | [AliExpress](https://www.aliexpress.us/item/3256802805623401.html?spm=a2g0o.cart.0.0.792f38daF3RcWu&mp=1&pdp_npi=6%40dis%21USD%21USD+3.73%21USD+3.28%21%21USD+3.28%21%21%21%40210327ef17977383097564592e0f2f%2112000023106133590%21ct%21US%218341090660%21%211%210%21&_gl=1*twl8om*_gcl_aw*R0NMLjE3OTc3Mzc3NzUuQ2p3S0NBancwZmJXQmhCa0Vpd0F3SnVROGQxNnpKUFVmNms3enBmVUhWZ1VPR3ZBcnk2VVMyQXp0MF9rdVJMd1pqUXdWLXd4Z3FMXzZSb0NLNVFRQXZEX0J3RQ..*_gcl_dc*R0NMLjE3OTc3Mzc3NzUuQ2p3S0NBancwZmJXQmhCa0Vpd0F3SnVROGQxNnpKUFVmNms3enBmVUhWZ1VPR3ZBcnk2VVMyQXp0MF9rdVJMd1pqUXdWLXd4Z3FMXzZSb0NLNVFRQXZEX0J3RQ..*_gcl_au*ODkwMzgyODczLjE3OTE3NzUwMzY.*_ga*MjAxODM4NjYwNi4xNzkzMDYzMzc5*_ga_VED1YSGNC7*czE3OTc3Mzc3NzIkbzckZzEkdDE3OTc3Mzg0NDckajQ5JGwwJGgw&gatewayAdapt=glo2usa) | $3.28 | $3.28 |
-| Capacitors | 1 | [AliExpress](https://www.aliexpress.us/item/3256809784622339.html?spm=a2g0o.cart.0.0.792f38daF3RcWu&mp=1&pdp_npi=6%40dis%21USD%21USD%201.33%21USD%201.20%21%21USD%201.20%21%21%21%40210327ef17977383097564592e0f2f%2112000050723873362%21ct%21US%218341090660%21%211%210%21&_gl=1*sh423d*_gcl_aw*R0NMLjE3OTc3Mzc3NzUuQ2p3S0NBancwZmJXQmhCa0Vpd0F3SnVROGQxNnpKUFVmNms3enBmVUhWZ1VPR3ZBcnk2VVMyQXp0MF9rdVJMd1pqUXdWLXd4Z3FMXzZSb0NLNVFRQXZEX0J3RQ..*_gcl_dc*R0NMLjE3OTc3Mzc3NzUuQ2p3S0NBancwZmJXQmhCa0Vpd0F3SnVROGQxNnpKUFVmNms3enBmVUhWZ1VPR3ZBcnk2VVMyQXp0MF9rdVJMd1pqUXdWLXd4Z3FMXzZSb0NLNVFRQXZEX0J3RQ..*_gcl_au*ODkwMzgyODczLjE3OTE3NzUwMzY.*_ga*MjAxODM4NjYwNi4xNzkzMDYzMzc5*_ga_VED1YSGNC7*czE3OTc3Mzc3NzIkbzckZzEkdDE3OTc3Mzg1NDkkajExJGwwJGgw&gatewayAdapt=glo2usa&_randl_shipto=US) | 1.20 | 1.20 |
+| Capacitors | 1 | [AliExpress](https://www.aliexpress.us/item/3256809784622339.html?spm=a2g0o.cart.0.0.792f38daF3RcWu&mp=1&pdp_npi=6%40dis%21USD%21USD%201.33%21USD%201.20%21%21USD%201.20%21%21%21%40210327ef17977383097564592e0f2f%2112000050723873362%21ct%21US%218341090660%21%211%210%21&_gl=1*sh423d*_gcl_aw*R0NMLjE3OTc3Mzc3NzUuQ2p3S0NBancwZmJXQmhCa0Vpd0F3SnVROGQxNnpKUFVmNms3enBmVUhWZ1VPR3ZBcnk2VVMyQXp0MF9rdVJMd1pqUXdWLXd4Z3FMXzZSb0NLNVFRQXZEX0J3RQ..*_gcl_dc*R0NMLjE3OTc3Mzc3NzUuQ2p3S0NBancwZmJXQmhCa0Vpd0F3SnVROGQxNnpKUFVmNms3enBmVUhWZ1VPR3ZBcnk2VVMyQXp0MF9rdVJMd1pqUXdWLXd4Z3FMXzZSb0NLNVFRQXZEX0J3RQ..*_gcl_au*ODkwMzgyODczLjE3OTE3NzUwMzY.*_ga*MjAxODM4NjYwNi4xNzkzMDYzMzc5*_ga_VED1YSGNC7*czE3OTc3Mzc3NzIkbzckZzEkdDE3OTc3Mzg1NDkkajExJGwwJGgw&gatewayAdapt=glo2usa&_randl_shipto=US) | $1.20 | $1.20 |
 | PCB | 1 | [JLCPCB](https://cart.jlcpcb.com/quote) | $2.00 | $2.00 | 
 | Estimated total shipping |  |  |  | $14.25 |  |
 | **Total** |  |  |  | **$38.53** |  |
